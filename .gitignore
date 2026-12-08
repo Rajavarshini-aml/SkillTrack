@@ -1,0 +1,27 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local database (may contain personal data)
+*.db
+*.sqlite
+*.sqlite3
+
+# Secrets and local config
+.env
+.streamlit/secrets.toml
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# AI-tool skill folders (optional)
+.cursor/
+.claude/
